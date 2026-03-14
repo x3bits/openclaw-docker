@@ -1,0 +1,39 @@
+{
+    "browser": {
+        "enabled": true,
+        "executablePath": "/usr/bin/chromium",
+        "headless": false,
+        "noSandbox": true
+    },
+    "models": {
+        "mode": "merge",
+        "providers": {
+            "siliconflow": {
+                "baseUrl": "https://api.siliconflow.cn/v1",
+                "apiKey": "your-api-key",
+                "api": "openai-completions",
+                "models": [
+                    {
+                        "id": "Qwen/Qwen3-8B",
+                        "name": "Qwen3-8B",
+                        "input": [
+                            "text"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "agents": {
+        "defaults": {
+            "model": {
+                "primary": "siliconflow/Qwen/Qwen3-8B"
+            },
+            "workspace": "/config/.openclaw/workspace"
+        }
+    },
+    "gateway": {
+        "mode": "local",
+        "bind": "lan"
+    }
+}

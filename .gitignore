@@ -1,0 +1,32 @@
+openclaw/*
+!openclaw/openclaw.json
+
+# macOS
+.DS_Store
+
+# 编辑器 & IDE
+.vscode/
+.idea/
+*.iml
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node / 前端
+node_modules/
+dist/
+build/
+
+# Docker
+*.pid
+
